@@ -77,7 +77,7 @@ A Helm chart for monitoring OpenEBS
 | kube-prometheus-stack.prometheus.service.type | string | `"NodePort"` |  |
 | kube-prometheus-stack.prometheusOperator.enabled | bool | `true` |  |
 | localpv-provisioner.analytics.enabled | bool | `true` |  |
-| localpv-provisioner.enabled | bool | `true` |  |
+| localpv-provisioner.enabled | bool | `true` | Install the bundled localpv-provisioner. |
 | localpv-provisioner.hostpathClass.enabled | bool | `true` | Enable default hostpath localpv StorageClass. |
 | localpv-provisioner.hostpathClass.name | string | `"openebs-hostpath"` |  |
 | nameOverride | string | `""` |  |
