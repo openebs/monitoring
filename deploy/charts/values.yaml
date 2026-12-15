@@ -191,6 +191,12 @@ kube-prometheus-stack:
       size: 1Gi
 
 localpv-provisioner:
+  # -- Install the bundled localpv-provisioner.
+  # Set this to false when the cluster already runs OpenEBS: that cluster owns
+  # the cluster-scoped openebs-hostpath StorageClass through the openebs chart,
+  # and a second release cannot adopt it, so the install fails before anything
+  # is created. The chart's Prometheus and Grafana persistence default to that
+  # same StorageClass, which the existing OpenEBS install already provides.
   enabled: true
   hostpathClass:
     name: openebs-hostpath
